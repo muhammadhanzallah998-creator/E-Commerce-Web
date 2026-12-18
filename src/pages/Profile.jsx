@@ -1,0 +1,2 @@
+import {useAuth} from "../context/AuthContext";import PageHeader from "../components/ui/PageHeader";
+export default function Profile(){const {user}=useAuth();return <><PageHeader title="My profile" subtitle="Your account information."/><div className="panel profile"><div className="avatar">{user.name?.[0]?.toUpperCase()}</div><h2>{user.name}</h2><p>{user.email}</p><span className="role-chip">{user.role}</span><p className="hint">Demo profile. Firebase profile sync can be connected later.</p></div></>}
